@@ -1,4 +1,4 @@
-# 🐍 CodSoft Python Programming Internship
+# CodSoft Python Programming Internship
 
 Welcome to my repository for the **CodSoft Python Programming Internship**.
 
@@ -10,11 +10,11 @@ This repository contains all the Python projects that I completed during the int
 
 | Task | Project | Description |
 |------|---------|-------------|
-| ✅ Task 1 | To-Do List | A menu-driven application to add, view, complete, and delete daily tasks. |
-| ✅ Task 2 | Calculator | A calculator supporting multiple arithmetic operations with input validation. |
-| ✅ Task 3 | Password Generator | A customizable password generator that creates strong and secure passwords. |
-| ✅ Task 4 | Rock Paper Scissors | An interactive game against the computer with score tracking and replay option. |
-| ✅ Task 5 | Contact Book | A contact management system to add, search, update, and delete contacts. |
+| Task 1 | To-Do List | A menu-driven application to add, view, complete, and delete daily tasks. |
+| Task 2 | Calculator | A calculator supporting multiple arithmetic operations with input validation. |
+| Task 3 | Password Generator | A customizable password generator that creates strong and secure passwords. |
+| Task 4 | Rock Paper Scissors | An interactive game against the computer with score tracking and replay option. |
+| Task 5 | Contact Book | A contact management system to add, search, update, and delete contacts. |
 
 ---
 
@@ -47,7 +47,7 @@ CODSOFT_PYTHON
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/CODSOFT_PYTHON.git
+git clone https://github.com/sagarpranav118-prog/CODSOFT_PYTHON.git
 ```
 
 2. Navigate to the project folder:
